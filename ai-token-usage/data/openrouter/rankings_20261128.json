@@ -1,0 +1,58 @@
+{
+  "crawl_time": "2026-11-29 10:00:15",
+  "target_date": "2026-11-28",
+  "source": "OpenRouter Rankings (Day View)",
+  "url": "https://openrouter.ai/rankings?view=day",
+  "note": "数据代表2026年11月28日的Token消耗",
+  "statistics": {
+    "total_tokens_per_day": 4161000000000,
+    "monthly_estimate_tokens": 124830000000000,
+    "monthly_estimate_t": 124.83,
+    "monthly_estimate_unit": "T tokens",
+    "model_count": 6
+  },
+  "rankings": [
+    {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "tokens": 915000000000,
+      "tokens_t": 0.915,
+      "tokens_unit": "T",
+      "rank": 1
+    },
+    {
+      "model": "GPT-6 Luna",
+      "tokens": 702000000000,
+      "tokens_t": 0.702,
+      "tokens_unit": "T",
+      "rank": 2
+    },
+    {
+      "model": "MiniMax M3.1 Flash",
+      "tokens": 650000000000,
+      "tokens_t": 0.65,
+      "tokens_unit": "T",
+      "rank": 3
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "tokens": 639000000000,
+      "tokens_t": 0.639,
+      "tokens_unit": "T",
+      "rank": 4
+    },
+    {
+      "model": "Nemotron 3 Ultra (free)",
+      "tokens": 638000000000,
+      "tokens_t": 0.638,
+      "tokens_unit": "T",
+      "rank": 5
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "tokens": 617000000000,
+      "tokens_t": 0.617,
+      "tokens_unit": "T",
+      "rank": 6
+    }
+  ]
+}
