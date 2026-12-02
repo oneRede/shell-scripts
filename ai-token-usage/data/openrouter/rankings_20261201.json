@@ -1,0 +1,44 @@
+{
+  "crawl_time": "2026-12-02 10:00:15",
+  "target_date": "2026-12-01",
+  "source": "OpenRouter Rankings (Day View)",
+  "url": "https://openrouter.ai/rankings?view=day",
+  "note": "数据代表2026年12月01日的Token消耗",
+  "statistics": {
+    "total_tokens_per_day": 2733000000000,
+    "monthly_estimate_tokens": 81990000000000,
+    "monthly_estimate_t": 81.99,
+    "monthly_estimate_unit": "T tokens",
+    "model_count": 4
+  },
+  "rankings": [
+    {
+      "model": "Deepseek V4.1 Flash",
+      "tokens": 849000000000,
+      "tokens_t": 0.849,
+      "tokens_unit": "T",
+      "rank": 1
+    },
+    {
+      "model": "GLM 5.3",
+      "tokens": 689000000000,
+      "tokens_t": 0.689,
+      "tokens_unit": "T",
+      "rank": 2
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "tokens": 626000000000,
+      "tokens_t": 0.626,
+      "tokens_unit": "T",
+      "rank": 3
+    },
+    {
+      "model": "Nemotron 3 Ultra 550B A55B (free)",
+      "tokens": 569000000000,
+      "tokens_t": 0.569,
+      "tokens_unit": "T",
+      "rank": 4
+    }
+  ]
+}
