@@ -1,0 +1,37 @@
+{
+  "crawl_time": "2026-12-09 10:00:14",
+  "target_date": "2026-12-08",
+  "source": "OpenRouter Rankings (Day View)",
+  "url": "https://openrouter.ai/rankings?view=day",
+  "note": "数据代表2026年12月08日的Token消耗",
+  "statistics": {
+    "total_tokens_per_day": 1859000000000,
+    "monthly_estimate_tokens": 55770000000000,
+    "monthly_estimate_t": 55.77,
+    "monthly_estimate_unit": "T tokens",
+    "model_count": 3
+  },
+  "rankings": [
+    {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "tokens": 675000000000,
+      "tokens_t": 0.675,
+      "tokens_unit": "T",
+      "rank": 1
+    },
+    {
+      "model": "MiniMax M3.1 Flash",
+      "tokens": 604000000000,
+      "tokens_t": 0.604,
+      "tokens_unit": "T",
+      "rank": 2
+    },
+    {
+      "model": "Nemotron 3 Ultra (free)",
+      "tokens": 580000000000,
+      "tokens_t": 0.58,
+      "tokens_unit": "T",
+      "rank": 3
+    }
+  ]
+}
