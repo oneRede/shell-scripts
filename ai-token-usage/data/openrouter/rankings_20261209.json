@@ -1,0 +1,30 @@
+{
+  "crawl_time": "2026-12-10 10:00:19",
+  "target_date": "2026-12-09",
+  "source": "OpenRouter Rankings (Day View)",
+  "url": "https://openrouter.ai/rankings?view=day",
+  "note": "数据代表2026年12月09日的Token消耗",
+  "statistics": {
+    "total_tokens_per_day": 1366000000000,
+    "monthly_estimate_tokens": 40980000000000,
+    "monthly_estimate_t": 40.98,
+    "monthly_estimate_unit": "T tokens",
+    "model_count": 2
+  },
+  "rankings": [
+    {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "tokens": 705000000000,
+      "tokens_t": 0.705,
+      "tokens_unit": "T",
+      "rank": 1
+    },
+    {
+      "model": "Gemini 4 Neon",
+      "tokens": 661000000000,
+      "tokens_t": 0.661,
+      "tokens_unit": "T",
+      "rank": 2
+    }
+  ]
+}
