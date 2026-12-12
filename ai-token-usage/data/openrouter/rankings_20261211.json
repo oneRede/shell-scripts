@@ -1,0 +1,30 @@
+{
+  "crawl_time": "2026-12-12 10:00:15",
+  "target_date": "2026-12-11",
+  "source": "OpenRouter Rankings (Day View)",
+  "url": "https://openrouter.ai/rankings?view=day",
+  "note": "数据代表2026年12月11日的Token消耗",
+  "statistics": {
+    "total_tokens_per_day": 1247000000000,
+    "monthly_estimate_tokens": 37410000000000,
+    "monthly_estimate_t": 37.41,
+    "monthly_estimate_unit": "T tokens",
+    "model_count": 2
+  },
+  "rankings": [
+    {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "tokens": 629000000000,
+      "tokens_t": 0.629,
+      "tokens_unit": "T",
+      "rank": 1
+    },
+    {
+      "model": "MiniMax M3.1 Flash",
+      "tokens": 618000000000,
+      "tokens_t": 0.618,
+      "tokens_unit": "T",
+      "rank": 2
+    }
+  ]
+}
