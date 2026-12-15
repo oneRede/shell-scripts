@@ -1,0 +1,30 @@
+{
+  "crawl_time": "2026-12-15 10:00:25",
+  "target_date": "2026-12-14",
+  "source": "OpenRouter Rankings (Day View)",
+  "url": "https://openrouter.ai/rankings?view=day",
+  "note": "数据代表2026年12月14日的Token消耗",
+  "statistics": {
+    "total_tokens_per_day": 1116000000000,
+    "monthly_estimate_tokens": 33480000000000,
+    "monthly_estimate_t": 33.48,
+    "monthly_estimate_unit": "T tokens",
+    "model_count": 2
+  },
+  "rankings": [
+    {
+      "model": "DeepSeek V4.1 Flash 1017",
+      "tokens": 578000000000,
+      "tokens_t": 0.578,
+      "tokens_unit": "T",
+      "rank": 1
+    },
+    {
+      "model": "Claude Sonnet 5.5",
+      "tokens": 538000000000,
+      "tokens_t": 0.538,
+      "tokens_unit": "T",
+      "rank": 2
+    }
+  ]
+}
