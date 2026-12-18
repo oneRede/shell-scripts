@@ -1,0 +1,37 @@
+{
+  "crawl_time": "2026-12-18 10:01:40",
+  "target_date": "2026-12-17",
+  "source": "OpenRouter Rankings (Day View)",
+  "url": "https://openrouter.ai/rankings?view=day",
+  "note": "数据代表2026年12月17日的Token消耗",
+  "statistics": {
+    "total_tokens_per_day": 2439000000000,
+    "monthly_estimate_tokens": 73170000000000,
+    "monthly_estimate_t": 73.17,
+    "monthly_estimate_unit": "T tokens",
+    "model_count": 3
+  },
+  "rankings": [
+    {
+      "model": "DeepSeek V4.1 Flash 1214",
+      "tokens": 928000000000,
+      "tokens_t": 0.928,
+      "tokens_unit": "T",
+      "rank": 1
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "tokens": 787000000000,
+      "tokens_t": 0.787,
+      "tokens_unit": "T",
+      "rank": 2
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "tokens": 724000000000,
+      "tokens_t": 0.724,
+      "tokens_unit": "T",
+      "rank": 3
+    }
+  ]
+}
