@@ -1,0 +1,44 @@
+{
+  "crawl_time": "2026-12-24 10:01:00",
+  "target_date": "2026-12-23",
+  "source": "OpenRouter Rankings (Day View)",
+  "url": "https://openrouter.ai/rankings?view=day",
+  "note": "数据代表2026年12月23日的Token消耗",
+  "statistics": {
+    "total_tokens_per_day": 3115000000000,
+    "monthly_estimate_tokens": 93450000000000,
+    "monthly_estimate_t": 93.45,
+    "monthly_estimate_unit": "T tokens",
+    "model_count": 4
+  },
+  "rankings": [
+    {
+      "model": "DeepSeek V4.1 Flash 1214",
+      "tokens": 971000000000,
+      "tokens_t": 0.971,
+      "tokens_unit": "T",
+      "rank": 1
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "tokens": 829000000000,
+      "tokens_t": 0.829,
+      "tokens_unit": "T",
+      "rank": 2
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "tokens": 820000000000,
+      "tokens_t": 0.82,
+      "tokens_unit": "T",
+      "rank": 3
+    },
+    {
+      "model": "Claude Haiku 5.5",
+      "tokens": 495000000000,
+      "tokens_t": 0.495,
+      "tokens_unit": "T",
+      "rank": 4
+    }
+  ]
+}
