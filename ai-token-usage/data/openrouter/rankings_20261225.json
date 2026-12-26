@@ -1,0 +1,58 @@
+{
+  "crawl_time": "2026-12-26 10:01:03",
+  "target_date": "2026-12-25",
+  "source": "OpenRouter Rankings (Day View)",
+  "url": "https://openrouter.ai/rankings?view=day",
+  "note": "数据代表2026年12月25日的Token消耗",
+  "statistics": {
+    "total_tokens_per_day": 4620000000000,
+    "monthly_estimate_tokens": 138600000000000,
+    "monthly_estimate_t": 138.6,
+    "monthly_estimate_unit": "T tokens",
+    "model_count": 6
+  },
+  "rankings": [
+    {
+      "model": "DeepSeek V4.1 Flash 1214",
+      "tokens": 879000000000,
+      "tokens_t": 0.879,
+      "tokens_unit": "T",
+      "rank": 1
+    },
+    {
+      "model": "GLM 5.3 Flash",
+      "tokens": 878000000000,
+      "tokens_t": 0.878,
+      "tokens_unit": "T",
+      "rank": 2
+    },
+    {
+      "model": "GPT-6 Luna",
+      "tokens": 856000000000,
+      "tokens_t": 0.856,
+      "tokens_unit": "T",
+      "rank": 3
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "tokens": 743000000000,
+      "tokens_t": 0.743,
+      "tokens_unit": "T",
+      "rank": 4
+    },
+    {
+      "model": "Mistral 5 Flash",
+      "tokens": 728000000000,
+      "tokens_t": 0.728,
+      "tokens_unit": "T",
+      "rank": 5
+    },
+    {
+      "model": "Decider V1.3 (free)",
+      "tokens": 536000000000,
+      "tokens_t": 0.536,
+      "tokens_unit": "T",
+      "rank": 6
+    }
+  ]
+}
