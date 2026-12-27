@@ -1,0 +1,58 @@
+{
+  "crawl_time": "2026-12-27 10:00:54",
+  "target_date": "2026-12-26",
+  "source": "OpenRouter Rankings (Day View)",
+  "url": "https://openrouter.ai/rankings?view=day",
+  "note": "数据代表2026年12月26日的Token消耗",
+  "statistics": {
+    "total_tokens_per_day": 4363000000000,
+    "monthly_estimate_tokens": 130890000000000,
+    "monthly_estimate_t": 130.89,
+    "monthly_estimate_unit": "T tokens",
+    "model_count": 6
+  },
+  "rankings": [
+    {
+      "model": "DeepSeek V4.1 Flash 1214",
+      "tokens": 986000000000,
+      "tokens_t": 0.986,
+      "tokens_unit": "T",
+      "rank": 1
+    },
+    {
+      "model": "Muse Ember 1.1",
+      "tokens": 934000000000,
+      "tokens_t": 0.934,
+      "tokens_unit": "T",
+      "rank": 2
+    },
+    {
+      "model": "GLM 5.3 Flash",
+      "tokens": 755000000000,
+      "tokens_t": 0.755,
+      "tokens_unit": "T",
+      "rank": 3
+    },
+    {
+      "model": "Kimi K3.1 Pro",
+      "tokens": 724000000000,
+      "tokens_t": 0.724,
+      "tokens_unit": "T",
+      "rank": 4
+    },
+    {
+      "model": "MiniMax M4",
+      "tokens": 486000000000,
+      "tokens_t": 0.486,
+      "tokens_unit": "T",
+      "rank": 5
+    },
+    {
+      "model": "Claude Opus 5.5",
+      "tokens": 478000000000,
+      "tokens_t": 0.478,
+      "tokens_unit": "T",
+      "rank": 6
+    }
+  ]
+}
